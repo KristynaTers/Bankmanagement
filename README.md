@@ -66,7 +66,7 @@ financial years 2021 to 2025 (250 rows, one row per firm and year). Amounts in C
 
 The firms are not listed, so their market value of equity is not observable. It is estimated with the
 year-end price-to-book ratio of the sector. The sector ratio is the average of two companies listed on
-SIX Swiss Exchange (year-end values, source: companiesmarketcap.com, retrieved 27 November 2026), rounded to two decimals:
+SIX Swiss Exchange (year-end values, source: companiesmarketcap.com, retrieved 27 November 2026), rounded half up to two decimals:
 
 | Sector | Listed companies | 2021 | 2022 | 2023 | 2024 | 2025 |
 |---|---|---|---|---|---|---|
@@ -97,3 +97,4 @@ dataset over the five years (25 rows), for the exercise by hand.
 - `sme_altman_exercise.csv`: ratios for the exercise by hand
 - `make_sme.py`: script that generated the SME dataset (seed 1968, fully reproducible)
 - `binary_response_models.ipynb`: Colab notebook for the handout Binary Response Models
+- `altman_z_score.ipynb`: Colab notebook for the handout Credit Risk (Altman Z-score)
